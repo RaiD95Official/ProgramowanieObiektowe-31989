@@ -1,0 +1,14 @@
+E:\Rider\lab3\lab3\bin\Debug\net10.0\lab3.exe
+E:\Rider\lab3\lab3\bin\Debug\net10.0\lab3.deps.json
+E:\Rider\lab3\lab3\bin\Debug\net10.0\lab3.runtimeconfig.json
+E:\Rider\lab3\lab3\bin\Debug\net10.0\lab3.dll
+E:\Rider\lab3\lab3\bin\Debug\net10.0\lab3.pdb
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.AssemblyInfoInputs.cache
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.AssemblyInfo.cs
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.csproj.CoreCompileInputs.cache
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.dll
+E:\Rider\lab3\lab3\obj\Debug\net10.0\refint\lab3.dll
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.pdb
+E:\Rider\lab3\lab3\obj\Debug\net10.0\lab3.genruntimeconfig.cache
+E:\Rider\lab3\lab3\obj\Debug\net10.0\ref\lab3.dll

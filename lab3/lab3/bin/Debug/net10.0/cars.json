@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 1,
+    "Brand": "Opel",
+    "Model": "Astra",
+    "EngineCapacity": 1.6,
+    "ProductionYear": 2000,
+    "Price": 4500
+  },
+  {
+    "Id": 2,
+    "Brand": "Renault",
+    "Model": "Scenic 2",
+    "EngineCapacity": 1.6,
+    "ProductionYear": 2007,
+    "Price": 12000
+  }
+]
