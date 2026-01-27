@@ -1,0 +1,12 @@
+[
+  {
+    "$type": "Dysk",
+    "Typ": "SSD",
+    "PojemnoscGB": 500,
+    "Id": 4527,
+    "Producent": "asdas",
+    "Model": "asdsad",
+    "Ilosc": 12,
+    "Cena": 123
+  }
+]

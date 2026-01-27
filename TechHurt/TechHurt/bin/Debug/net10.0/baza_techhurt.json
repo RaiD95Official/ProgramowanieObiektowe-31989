@@ -1,0 +1,11 @@
+[
+  {
+    "$type": "KartaGraficzna",
+    "Vram": 12,
+    "Id": 6323,
+    "Producent": "Nvidia",
+    "Model": "RXT 5060",
+    "Ilosc": 7,
+    "Cena": 5000
+  }
+]

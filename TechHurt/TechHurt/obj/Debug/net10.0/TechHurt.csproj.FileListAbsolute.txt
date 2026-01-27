@@ -1,0 +1,14 @@
+E:\Rider\TechHurt\TechHurt\bin\Debug\net10.0\TechHurt.exe
+E:\Rider\TechHurt\TechHurt\bin\Debug\net10.0\TechHurt.deps.json
+E:\Rider\TechHurt\TechHurt\bin\Debug\net10.0\TechHurt.runtimeconfig.json
+E:\Rider\TechHurt\TechHurt\bin\Debug\net10.0\TechHurt.dll
+E:\Rider\TechHurt\TechHurt\bin\Debug\net10.0\TechHurt.pdb
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.AssemblyInfoInputs.cache
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.AssemblyInfo.cs
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.csproj.CoreCompileInputs.cache
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.dll
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\refint\TechHurt.dll
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.pdb
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\TechHurt.genruntimeconfig.cache
+E:\Rider\TechHurt\TechHurt\obj\Debug\net10.0\ref\TechHurt.dll
