@@ -1,0 +1,14 @@
+E:\Rider\Zad4\zad4\bin\Debug\net10.0\zad4.exe
+E:\Rider\Zad4\zad4\bin\Debug\net10.0\zad4.deps.json
+E:\Rider\Zad4\zad4\bin\Debug\net10.0\zad4.runtimeconfig.json
+E:\Rider\Zad4\zad4\bin\Debug\net10.0\zad4.dll
+E:\Rider\Zad4\zad4\bin\Debug\net10.0\zad4.pdb
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.AssemblyInfoInputs.cache
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.AssemblyInfo.cs
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.csproj.CoreCompileInputs.cache
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.dll
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\refint\zad4.dll
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.pdb
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\zad4.genruntimeconfig.cache
+E:\Rider\Zad4\zad4\obj\Debug\net10.0\ref\zad4.dll
