@@ -1,0 +1,14 @@
+E:\Rider\polimorfizm\polimorfizm\bin\Debug\net10.0\polimorfizm.exe
+E:\Rider\polimorfizm\polimorfizm\bin\Debug\net10.0\polimorfizm.deps.json
+E:\Rider\polimorfizm\polimorfizm\bin\Debug\net10.0\polimorfizm.runtimeconfig.json
+E:\Rider\polimorfizm\polimorfizm\bin\Debug\net10.0\polimorfizm.dll
+E:\Rider\polimorfizm\polimorfizm\bin\Debug\net10.0\polimorfizm.pdb
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.AssemblyInfoInputs.cache
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.AssemblyInfo.cs
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.csproj.CoreCompileInputs.cache
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.dll
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\refint\polimorfizm.dll
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.pdb
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\polimorfizm.genruntimeconfig.cache
+E:\Rider\polimorfizm\polimorfizm\obj\Debug\net10.0\ref\polimorfizm.dll

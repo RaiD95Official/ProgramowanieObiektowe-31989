@@ -1,0 +1,14 @@
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\bin\Debug\net10.0\mini-projekt-zoo.exe
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\bin\Debug\net10.0\mini-projekt-zoo.deps.json
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\bin\Debug\net10.0\mini-projekt-zoo.runtimeconfig.json
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\bin\Debug\net10.0\mini-projekt-zoo.dll
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\bin\Debug\net10.0\mini-projekt-zoo.pdb
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.AssemblyInfoInputs.cache
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.AssemblyInfo.cs
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.csproj.CoreCompileInputs.cache
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.dll
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\refint\mini-projekt-zoo.dll
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.pdb
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\mini-projekt-zoo.genruntimeconfig.cache
+E:\Rider\mini-projekt-zoo\mini-projekt-zoo\obj\Debug\net10.0\ref\mini-projekt-zoo.dll
